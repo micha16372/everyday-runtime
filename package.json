@@ -44,9 +44,9 @@
     "oxlint": "^1.85.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "twenty-client-sdk": "2.51.3",
-    "twenty-sdk": "2.51.3",
-    "twenty-ui": "2.51.3",
+    "twenty-client-sdk": "2.65.0",
+    "twenty-sdk": "2.65.0",
+    "twenty-ui": "2.65.0",
     "typescript": "^5.9.3",
     "vite": "8.3.5",
     "vitest": "^5.0.5"
