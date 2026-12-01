@@ -67,7 +67,7 @@ jobs:
 
       - name: Spawn Twenty test instance
         id: twenty
-        uses: twentyhq/twenty/.github/actions/spawn-twenty-app-dev-test@19bb8009e0b43f10e9ab801b9cd84b04fefe168b # main, 2026-09-26
+        uses: twentyhq/twenty/.github/actions/spawn-twenty-app-dev-test@6a33ebb2db8f9e13a5d472feb918a07a01e0e403 # main, 2026-09-26
         with:
           twenty-version: ${{ env.TWENTY_VERSION }}
 
